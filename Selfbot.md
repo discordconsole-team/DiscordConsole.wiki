@@ -18,7 +18,7 @@ The console will change channel for you.
 
 ## Disabling it?
 Hate saving time, do you? Well, ok, I'll show you how.  
-Run `disableintercept` in the console, or in a bash or autorun script.  
+Run `intercept false` in the console, or in a bash or autorun script.  
 Yes, that's literally it.
 
-If you regret your desicion, and want to start saving time again, just run `enableintercept`.
+If you regret your desicion, and want to start saving time again, just run `intercept true`.

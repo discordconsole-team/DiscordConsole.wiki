@@ -19,6 +19,9 @@ update.available=Update available! Version
 update.available.dev=Latest stable release:
 ```
 
+Same with the special `console.` translation.  
+That let's you change the `console.` prefix when [using DiscordConsole as a selfbot](https://github.com/LEGOlord208/DiscordConsole/wiki/Selfbot).
+
 ## Running
 Just use the `--lang` parameter. You can point it to a file!
 ```
